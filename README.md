@@ -3,6 +3,8 @@
 A single-page app for memorizing text one line at a time, currently loaded
 with Shakespeare's Sonnet 18 ("Shall I compare thee to a summer's day?").
 
+![Screenshot of the Lyrics Trainer app showing the first line of Sonnet 18](screenshot.png)
+
 ## Usage
 
 Open `index.html` directly in a browser — no build step, no dependencies.
